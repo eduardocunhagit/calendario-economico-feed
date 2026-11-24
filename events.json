@@ -753,6 +753,18 @@
       "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
     },
     {
+      "id": "official:ibge:4579",
+      "kind": "economic",
+      "title": "Pesquisa de Orçamentos Familiares - 2024-2025 - Primeiros resultados",
+      "country": "Brasil",
+      "currency": "BRL",
+      "starts_at": "2026-11-27T10:00:00-03:00",
+      "date": "2026-11-27",
+      "time_status": "exact",
+      "importance": "low",
+      "source_url": "https://www.ibge.gov.br/pt/comunicados/48392-ibge-divulgara-em-27-de-novembro-a-pesquisa-de-orcamentos-familiares-pof-2024-2025-primeiros-resultados.html"
+    },
+    {
       "id": "official:boe:financial-stability-report-agency-briefing:2026-11-27",
       "kind": "economic",
       "title": "Nathanaël Benjamin and Bonnie Howard: Financial Stability Report National Agency briefing",
