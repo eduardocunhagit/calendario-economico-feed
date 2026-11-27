@@ -849,6 +849,18 @@
       "source_url": "https://www.bcb.gov.br/api/exportarics/sitebcb/agendaics?lista=Focus"
     },
     {
+      "id": "official:ecb:securities-holdings-statistics-dataset-shss:2026-11-30",
+      "kind": "economic",
+      "title": "ECB: Securities holdings statistics (Dataset: SHSS)",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-11-30T10:00:00+01:00",
+      "date": "2026-11-30",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
       "id": "official:bcb:openmarket:agendaics95estatisticasdomercadoaberto",
       "kind": "economic",
       "title": "Estatísticas do Mercado Aberto",
@@ -871,6 +883,30 @@
       "time_status": "exact",
       "importance": "medium",
       "source_url": "https://www.newyorkfed.org/research/calendars/i-nov26.html"
+    },
+    {
+      "id": "official:ecb:introductory-statement-by-ms-lagarde-at-econ-hearing-before-the-committee-on-economic-and-monetary-affairs-eco:2026-11-30",
+      "kind": "economic",
+      "title": "ECB Christine Lagarde: Introductory statement by Ms Lagarde at ECON Hearing before the Committee on Economic and Monetary Affairs (ECON) of the European Parliament in Brussels, Belgium",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-11-30T15:30:00+01:00",
+      "date": "2026-11-30",
+      "time_status": "exact",
+      "importance": "high",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
+      "id": "official:ecb:introductory-statement-by-ms-lagarde-in-her-capacity-as-esrb-chair-at-hearing-before-the-committee-on-economic:2026-11-30",
+      "kind": "economic",
+      "title": "ECB Christine Lagarde: Introductory statement by Ms Lagarde in her capacity as ESRB Chair at Hearing before the Committee on Economic and Monetary Affairs (ECON) in Brussels, Belgium",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-11-30T17:30:00+01:00",
+      "date": "2026-11-30",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
     },
     {
       "id": "official:fgv:ipc-s-4a-quadrissemana-nov-2026:2026-12-01",
@@ -907,6 +943,18 @@
       "time_status": "exact",
       "importance": "medium",
       "source_url": "https://www.ons.gov.uk/releasecalendar?limit=50&release-type=type-upcoming"
+    },
+    {
+      "id": "official:ecb:target-balances-statistics-dataset-tgb:2026-12-01",
+      "kind": "economic",
+      "title": "ECB: TARGET balances statistics (Dataset: TGB)",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-01T10:00:00+01:00",
+      "date": "2026-12-01",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
     },
     {
       "id": "official:eurostat:hicp-flash:2026-12-01",
@@ -969,6 +1017,78 @@
       "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
     },
     {
+      "id": "official:us.fed_speech.2fdcabad6ee9.2026-12-01",
+      "kind": "economic",
+      "title": "Testimony - Vice Chair for Supervision Michelle W. Bowman Hearing on Oversight of Prudential Regulators Before the U.S. House Financial Services Committee",
+      "country": "EUA",
+      "currency": "USD",
+      "starts_at": "2026-12-01T15:00:00+00:00",
+      "date": "2026-12-01",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "id": "official:ecb:consolidated-financial-statement-of-the-eurosystem:2026-12-01",
+      "kind": "economic",
+      "title": "ECB: Consolidated Financial Statement of the Eurosystem",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-01T15:00:00+01:00",
+      "date": "2026-12-01",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
+      "id": "official:ecb:euro-area-seasonally-adjusted-hicp-flash-estimate-dataset-hicp:2026-12-01",
+      "kind": "economic",
+      "title": "ECB: Euro area seasonally adjusted HICP flash estimate (Dataset: HICP)",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-01T15:00:00+01:00",
+      "date": "2026-12-01",
+      "time_status": "exact",
+      "importance": "high",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
+      "id": "official:ecb:weekly-app-and-pepp-update:2026-12-01",
+      "kind": "economic",
+      "title": "ECB: Weekly APP and PEPP update",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-01T15:00:00+01:00",
+      "date": "2026-12-01",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
+      "id": "official:ecb:moderation-of-policy-panel-by-mr-lane-at-ecb-conference-on-central-banking-economic-modelling-frontiers-trends:2026-12-01",
+      "kind": "economic",
+      "title": "ECB Philip R. Lane: Moderation of policy panel by Mr Lane at ECB conference on Central banking economic modelling frontiers: trends, cycles and structural shifts in Frankfurt, Germany",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-01T16:45:00+01:00",
+      "date": "2026-12-01",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
+      "id": "official:ecb:introductory-dinner-remarks-by-mr-lane-at-ecb-conference-on-central-banking-economic-modelling-frontiers-trend:2026-12-01",
+      "kind": "economic",
+      "title": "ECB Philip R. Lane: Introductory dinner remarks by Mr Lane at ECB conference on Central banking economic modelling frontiers: trends, cycles and structural shifts in Frankfurt, Germany",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-01T19:00:00+01:00",
+      "date": "2026-12-01",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
       "id": "official:fgv:ipc-s-capitais-4a-quadrissemana-nov-2026:2026-12-02",
       "kind": "economic",
       "title": "IPC-S Capitais – 4ª quadrissemana - Nov/2026",
@@ -1003,6 +1123,30 @@
       "time_status": "exact",
       "importance": "medium",
       "source_url": "https://www.ons.gov.uk/releasecalendar?limit=50&release-type=type-upcoming"
+    },
+    {
+      "id": "official:ecb:keynote-speech-by-ms-lagarde-at-emerge-europe-2026-in-amsterdam-netherlands:2026-12-02",
+      "kind": "economic",
+      "title": "ECB Christine Lagarde: Keynote speech by Ms Lagarde at EMERGE Europe 2026 in Amsterdam, Netherlands",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-02T09:40:00+01:00",
+      "date": "2026-12-02",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
+      "id": "official:ecb:euro-area-bank-interest-rate-statistics-dataset-mir:2026-12-02",
+      "kind": "economic",
+      "title": "ECB: Euro area bank interest rate statistics (Dataset: MIR)",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-02T10:00:00+01:00",
+      "date": "2026-12-02",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
     },
     {
       "id": "official:eurostat:unemployment:2026-12-02",
@@ -1041,6 +1185,42 @@
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/includes/wpsr-calendar.json"
     },
     {
+      "id": "official:ecb:guest-lecture-and-q-a-by-mr-lane-at-frankfurt-school-of-finance-and-management-s-centre-for-central-banking-in:2026-12-02",
+      "kind": "economic",
+      "title": "ECB Philip R. Lane: Guest lecture and Q&A by Mr Lane at Frankfurt School of Finance and Management's Centre for Central Banking in Frankfurt, Germany",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-02T16:00:00+01:00",
+      "date": "2026-12-02",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
+      "id": "official:ecb:participation-by-ms-schnabel-in-panel-discussion-at-german-federal-ministry-of-finance-event-on-the-launch-of:2026-12-02",
+      "kind": "economic",
+      "title": "ECB Isabel Schnabel: Participation by Ms Schnabel in panel discussion at German Federal Ministry of Finance event on the launch of \"Germany 2035\" in Berlin, Germany",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-02T17:30:00+01:00",
+      "date": "2026-12-02",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
+      "id": "official:ecb:dinner-speech-by-mr-vujcic-at-the-ecb-conference-on-financial-stability-and-macroprudential-policy-2026-in-fra:2026-12-02",
+      "kind": "economic",
+      "title": "ECB Boris Vujčić: Dinner speech by Mr Vujčić at the ECB Conference on Financial Stability and Macroprudential Policy 2026 in Frankfurt, Germany",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-02T18:30:00+01:00",
+      "date": "2026-12-02",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
       "id": "official:ibge:4333",
       "kind": "economic",
       "title": "Pesquisa Industrial Mensal: Produção Física - Brasil",
@@ -1063,6 +1243,18 @@
       "time_status": "exact",
       "importance": "medium",
       "source_url": "https://www.ons.gov.uk/releasecalendar?limit=50&release-type=type-upcoming"
+    },
+    {
+      "id": "official:ecb:participation-by-ms-lagarde-in-conversation-with-federal-president-frank-walter-steinmeier-at-forum-bellevue-i:2026-12-03",
+      "kind": "economic",
+      "title": "ECB Christine Lagarde: Participation by Ms Lagarde in conversation with Federal President Frank-Walter Steinmeier at Forum Bellevue in Berlin, Germany",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-03T10:00:00+01:00",
+      "date": "2026-12-03",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
     },
     {
       "id": "official:eurostat:ppi:2026-12-03",
@@ -1137,6 +1329,18 @@
       "source_url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
     },
     {
+      "id": "official:us.eia_natural_gas.2026-12-03",
+      "kind": "economic",
+      "title": "EIA Weekly Natural Gas Storage",
+      "country": "EUA",
+      "currency": "USD",
+      "starts_at": "2026-12-03T15:30:00+00:00",
+      "date": "2026-12-03",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://ir.eia.gov/ngs/ngs.html"
+    },
+    {
       "id": "official:ons:investment-in-intangible-assets-in-the-uk-2024:2026-12-04",
       "kind": "economic",
       "title": "Investment in intangible assets in the UK: 2024",
@@ -1159,6 +1363,18 @@
       "time_status": "exact",
       "importance": "medium",
       "source_url": "https://www.ons.gov.uk/releasecalendar?limit=50&release-type=type-upcoming"
+    },
+    {
+      "id": "official:ecb:harmonised-competitiveness-indicators-dataset-exr:2026-12-04",
+      "kind": "economic",
+      "title": "ECB: Harmonised Competitiveness Indicators (Dataset: EXR)",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-04T10:00:00+01:00",
+      "date": "2026-12-04",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
     },
     {
       "id": "official:eurostat:retail-trade:2026-12-04",
@@ -1197,6 +1413,18 @@
       "source_url": "https://www.bls.gov/schedule/news_release/bls.ics"
     },
     {
+      "id": "official:ecb:participation-by-mr-lane-in-high-level-panel-the-next-decade-of-the-eus-economic-governance-framework-the-role:2026-12-04",
+      "kind": "economic",
+      "title": "ECB Philip R. Lane: Participation by Mr Lane in high-level panel \"The next decade of the EU’s economic governance framework: the role of independent fiscal institutions\" at 10th Anniversary of European Fiscal Board’s Annual Conference \"Fiscal policy in turbulent times\" in Brussels, Belgium",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-04T14:00:00+01:00",
+      "date": "2026-12-04",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+    },
+    {
       "id": "official:us.umich_preliminary.2026-12-04",
       "kind": "economic",
       "title": "University of Michigan Consumer Sentiment and Inflation Expectations (Preliminary December)",
@@ -1207,6 +1435,18 @@
       "time_status": "exact",
       "importance": "medium",
       "source_url": "https://www.sca.isr.umich.edu/"
+    },
+    {
+      "id": "official:ecb:participation-by-mr-lane-in-conversation-on-financial-volatility-and-global-risks-at-5th-cepr-paris-symposium:2026-12-05",
+      "kind": "economic",
+      "title": "ECB Philip R. Lane: Participation by Mr Lane in \"Conversation on Financial Volatility and Global Risks\" at 5th CEPR Paris Symposium in Paris, France",
+      "country": "Eurozona",
+      "currency": "EUR",
+      "starts_at": "2026-12-05T17:00:00+01:00",
+      "date": "2026-12-05",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
     }
   ]
 }
