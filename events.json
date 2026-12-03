@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Sao_Paulo",
-  "updated_at": "2026-11-30T11:50:25.882081+00:00",
+  "updated_at": "2026-11-30T11:50:35.618609+00:00",
   "coverage_start": "2026-11-30",
   "coverage_end": "2026-12-13",
   "economic_coverage": [],
@@ -333,6 +333,18 @@
       "source_url": "https://portalibre.fgv.br/sites/default/files/users/user2867/calendario-2026-2027-14092026-suep_para-sgeo-v4.pdf"
     },
     {
+      "id": "official:us.adp_employment.2026-12-02",
+      "kind": "economic",
+      "title": "ADP National Employment Report",
+      "country": "EUA",
+      "currency": "USD",
+      "starts_at": "2026-12-02T08:15:00-05:00",
+      "date": "2026-12-02",
+      "time_status": "exact",
+      "importance": "medium",
+      "source_url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November"
+    },
+    {
       "id": "official:ibge:4332",
       "kind": "economic",
       "title": "Sistema de Contas Nacionais Trimestrais",
@@ -602,7 +614,7 @@
       "title": "ECB Boris Vujčić: Opening remarks by Mr Vujčić at Adopt AI International Summit in Paris, France",
       "country": "Eurozona",
       "currency": "EUR",
-      "starts_at": "2026-12-04T09:20:00+01:00",
+      "starts_at": "2026-12-04T09:15:00+01:00",
       "date": "2026-12-04",
       "time_status": "exact",
       "importance": "medium",
@@ -726,7 +738,7 @@
       "date": "2026-12-07",
       "time_status": "exact",
       "importance": "medium",
-      "source_url": "https://portalibre.fgv.br/sites/default/files/users/user2867/calendario-2026-2027-14092026-suep_para-sgeo-v4.pdf"
+      "source_url": "https://portalibre.fgv.br/calendario-de-divulgacao"
     },
     {
       "id": "official:bcb:focus:agendaics448relatoriofocus",
@@ -1050,7 +1062,7 @@
       "date": "2026-12-10",
       "time_status": "exact",
       "importance": "medium",
-      "source_url": "https://portalibre.fgv.br/sites/default/files/users/user2867/calendario-2026-2027-14092026-suep_para-sgeo-v4.pdf"
+      "source_url": "https://portalibre.fgv.br/calendario-de-divulgacao"
     },
     {
       "id": "official:us.cpi.052aea82b82603e4",
